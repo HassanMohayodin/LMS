@@ -1,0 +1,533 @@
+CRITICAL - 2026-04-18 12:00:56 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\pc\OneDrive\Documents\FYP\writable\session" is not writable by the PHP process.
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 101.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(101): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(919): session_start()
+ 4 SYSTEMPATH\Session\Session.php(241): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(693): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(258): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(199): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(664): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(258): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Common.php(982): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 APPPATH\Controllers\Auth.php(11): session()
+12 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->index()
+13 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+14 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+CRITICAL - 2026-04-18 12:02:05 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\pc\OneDrive\Documents\FYP\writable\session" is not writable by the PHP process.
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 101.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(101): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(919): session_start()
+ 4 SYSTEMPATH\Session\Session.php(241): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(693): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(258): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(199): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(664): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(258): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Common.php(982): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 APPPATH\Controllers\Auth.php(11): session()
+12 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->index()
+13 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+14 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:05:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:05:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:10:14 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:10:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:12:10 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:12:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:12:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:12:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:12:16 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:12:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:12:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:12:40 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:12:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:13:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:13:31 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:13:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'ci_user1'. SQLSTATE: 28000, code: 18456
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:20:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:20:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:21:08 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:21:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:35:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:35:38 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('student@lms.loc...')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:35:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('student@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:49:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:49:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:50:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:50:45 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@example.c...')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:50:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@example.com')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:54:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:54:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:55:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 12:55:28 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('test@example.co...')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 12:55:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('test@example.com')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 12:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 12:59:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:00:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 13:00:15 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 13:00:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 13:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:06:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-18 13:07:10 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87 in C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Connection.php:142
+Stack trace:
+#0 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(392): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\Users\pc\OneDrive\Documents\FYP\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\pc\OneDrive\Documents\FYP\system\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users"....', Array, false)
+#3 C:\Users\pc\OneDrive\Documents\FYP\system\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\Users\pc\OneDrive\Documents\FYP\system\BaseModel.php(676): CodeIgniter\Model->doFirst()
+#5 C:\Users\pc\OneDrive\Documents\FYP\app\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+#6 C:\Users\pc\OneDrive\Documents\FYP\app\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+#7 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(941): App\Controllers\Auth->login()
+#8 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\pc\OneDrive\Documents\FYP\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\pc\OneDrive\Documents\FYP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\pc\OneDrive\Documents\FYP\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\One...')
+#12 {main}
+CRITICAL - 2026-04-18 13:07:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Connection string is not valid [87].  SQLSTATE: 08001, code: 87
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 87
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\SQLSRV\Builder.php(610): CodeIgniter\Database\BaseConnection->query('SELECT "Users".*, "Roles"."name" as "role_name"
+FROM "LMS"."dbo"."Users"
+JOIN "LMS"."dbo"."Roles" ON "Roles"."id" = "Users"."role_id"
+WHERE "email" = :email:
+ ORDER BY (SELECT NULL)  OFFSET 0  ROWS FETCH NEXT 1 ROWS ONLY ', [...], false)
+ 3 SYSTEMPATH\Model.php(270): CodeIgniter\Database\SQLSRV\Builder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(19): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(34): App\Models\UserModel->getUserWithRole('admin@lms.local')
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\pc\\OneDrive\\Documents\\FYP\\public\\index.php')
+INFO - 2026-04-18 13:24:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:24:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:24:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:25:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:31:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:32:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:32:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:36:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:36:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:38:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:38:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:52:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:52:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:53:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:53:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:54:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:54:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 13:54:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:20:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:20:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:21:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:22:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-18 14:26:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
